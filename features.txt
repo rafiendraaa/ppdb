@@ -1,0 +1,21 @@
+Fitur yang sudah ada:
+1. Pendaftaran online dengan formulir lengkap
+2. Login untuk siswa dan admin
+3. Dashboard siswa untuk melihat status pendaftaran
+4. Dashboard admin untuk mengelola data pendaftar
+5. Pencarian dan filter berdasarkan nama atau NISN
+6. Perubahan status pendaftaran (pending, diterima, ditolak)
+7. Ekspor data ke file CSV
+8. Validasi input
+9. Enkripsi password
+10. Token CSRF untuk mencegah penyalahgunaan
+
+Fitur yang perlu ditambahkan berdasarkan teks promosi:
+1. Tampilan teks promosi di halaman utama (sudah ditampilkan)
+2. Pusat Bantuan 24/7 (perlu dibuat)
+3. Notifikasi status real-time (perlu diimplementasikan)
+4. Upload dokumen (perlu diimplementasikan)
+5. Verifikasi email (opsional untuk pengembangan selanjutnya)
+6. Dashboard statistik untuk admin (sebagian sudah ada)
+7. Manajemen jurusan (opsional untuk pengembangan selanjutnya)
+8. Manajemen admin (opsional untuk pengembangan selanjutnya)
